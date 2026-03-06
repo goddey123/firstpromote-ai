@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FirstPromote AI</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f5f7fb;
+padding:40px;
+}
+
+input{
+padding:12px;
+width:300px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 20px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:6px;
+margin-left:10px;
+}
+
+#result{
+margin-top:20px;
+padding:20px;
+background:white;
+border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>FirstPromote AI Script Generator</h1>
+
+<p>Create YouTube scripts using AI</p>
+
+<input id="prompt" placeholder="Enter your video topic">
+
+<button onclick="generate()">Generate</button>
+
+<div id="result"></div>
+
+<script>
+
+function generate(){
+
+const topic = document.getElementById("prompt").value;
+
+document.getElementById("result").innerHTML =
+"AI script will appear here after we connect the API.";
+
+}
+
+</script>
+
+</body>
+</html>
